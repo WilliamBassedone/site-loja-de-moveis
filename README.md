@@ -30,9 +30,6 @@ Site-Loja-de-moveis/
 ```bash
 # Clone o repositório
 git clone https://github.com/WilliamBassedone/site-loja-de-moveis.git
-
-# Acesse a pasta
-cd site-loja-de-moveis
 ```
 
 Abra o `index.html` no navegador. Requer conexão com internet para carregar a fonte do Google Fonts.
