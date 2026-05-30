@@ -28,8 +28,11 @@ Site-Loja-de-moveis/
 ## Como visualizar
 
 ```bash
-git clone https://github.com/seu-usuario/seu-repositorio.git
-cd Site-Loja-de-moveis
+# Clone o repositório
+git clone https://github.com/WilliamBassedone/site-loja-de-moveis.git
+
+# Acesse a pasta
+cd site-loja-de-moveis
 ```
 
 Abra o `index.html` no navegador. Requer conexão com internet para carregar a fonte do Google Fonts.
